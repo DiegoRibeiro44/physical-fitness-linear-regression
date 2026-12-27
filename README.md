@@ -55,3 +55,7 @@ Arquivos gerados em `outputs/`:
 - `shapiro_test.txt`, `breusch_pagan_test.txt`, `durbin_watson_test.txt`;
 - `tempo_vs_vo2.png` — dispersão com reta ajustada;
 - `residual_diagnostics.png` — painel de diagnóstico dos resíduos.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
